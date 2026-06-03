@@ -381,3 +381,17 @@ updateCartCount();
 function forgotPassword() {
     alert("Şifre yenileme bağlantısı kayıtlı e-posta adresinize gönderilecektir.");
 }
+function buyProducts() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    if (cart.length === 0) {
+        alert("Sepetiniz boş.");
+        return;
+    }
+
+    alert("Siparişiniz başarıyla oluşturuldu!");
+
+    localStorage.removeItem("cart");
+    updateCartCount();
+    loadCartPage();
+}

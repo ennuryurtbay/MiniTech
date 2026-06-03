@@ -439,3 +439,21 @@ input, textarea {
 .forgot-link:hover {
     text-decoration: underline;
 }
+.buy-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #28a745;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background: #218838;
+    transform: translateY(-2px);
+}
