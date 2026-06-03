@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ürün Ekle - MiniTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo"> MiniTech</div>
+
+    <div class="nav-links">
+        <a href="products.html">Ürünler</a>
+        <a href="add-product.html">Ürün Ekle</a>
+        <button onclick="logout()">Çıkış Yap</button>
+    </div>
+</nav>
+
+<div class="form-page">
+
+    <div class="form-box">
+
+        <h1>Ürün Ekle</h1>
+
+        <input type="text" id="name" placeholder="Ürün Adı">
+
+        <input type="text" id="brand" placeholder="Marka">
+
+        <input type="text" id="condition" placeholder="Durum (Çok İyi, İyi vb.)">
+
+        <input type="number" id="originalPrice" placeholder="Sıfır Fiyat">
+
+        <input type="number" id="secondHandPrice" placeholder="İkinci El Fiyat">
+
+        <label class="photo-upload-box">
+            <span>📷 Fotoğraf Seç / Fotoğraf Çek</span>
+            <input type="file" id="productImage" accept="image/*" onchange="previewImage(event)">
+        </label>
+
+        <img id="imagePreview" class="image-preview" style="display:none;">
+
+        <textarea id="description" placeholder="Ürün Açıklaması"></textarea>
+
+        <button onclick="addProduct()">Ürünü Kaydet</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

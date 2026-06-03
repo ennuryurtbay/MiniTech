@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MiniTech Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo"> MiniTech</div>
+
+    <div class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="products.html">Ürünler</a>
+        <a href="add-product.html">Ürün Ekle</a>
+
+        <a href="cart.html" class="cart-link">
+            🛒 Sepetim
+            <span id="cartCount">0</span>
+        </a>
+
+        <button onclick="logout()">Çıkış Yap</button>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>İkinci El Teknoloji Pazarı</h1>
+    <p>Satılabilir durumdaki teknolojik ürünleri sıfır fiyatlarıyla karşılaştır.</p>
+    <p id="welcomeText"></p>
+</section>
+
+<div class="controls">
+    <div class="search-area">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Ürün, marka veya açıklama ara..."
+            onkeypress="if(event.key==='Enter'){filterProducts()}"
+        >
+        <button onclick="filterProducts()">Ara</button>
+    </div>
+
+    <div class="category-buttons">
+        <button onclick="filterCategory('all')">Tümü</button>
+        <button onclick="filterCategory('phone')">Telefon</button>
+        <button onclick="filterCategory('computer')">Bilgisayar</button>
+        <button onclick="filterCategory('console')">Konsol</button>
+        <button onclick="filterCategory('gpu')">Ekran Kartı</button>
+        <button onclick="filterCategory('tablet')">Tablet</button>
+    </div>
+</div>
+
+<main class="page">
+    <div id="productList"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

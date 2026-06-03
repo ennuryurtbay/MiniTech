@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MiniTech Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo"> MiniTech</div>
+    <div class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="products.html">Ürünler</a>
+        <a href="add-product.html">Ürün Ekle</a>
+        <a href="cart.html" class="cart-link">🛒 Sepetim <span id="cartCount">0</span></a>
+        <button onclick="logout()">Çıkış Yap</button>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Sepetim</h1>
+    <p>Sepete eklediğiniz ürünleri burada görüntüleyebilirsiniz.</p>
+</section>
+
+<main class="page">
+    <div id="cartItems"></div>
+    <h2 id="cartTotal"></h2>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

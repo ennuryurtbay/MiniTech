@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ürün Düzenle - MiniTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo"> MiniTech</div>
+    <div class="nav-links">
+        <a href="products.html">Ürünler</a>
+        <a href="add-product.html">Ürün Ekle</a>
+        <button onclick="logout()">Çıkış Yap</button>
+    </div>
+</nav>
+
+<div class="form-page">
+    <div class="form-box">
+        <h1>Ürün Düzenle</h1>
+
+        <input type="text" id="editName" placeholder="Ürün Adı">
+        <input type="text" id="editBrand" placeholder="Marka">
+        <input type="text" id="editCondition" placeholder="Durum">
+        <input type="number" id="editOriginalPrice" placeholder="Sıfır Fiyat">
+        <input type="number" id="editSecondHandPrice" placeholder="İkinci El Fiyat">
+        <textarea id="editDescription" placeholder="Açıklama"></textarea>
+
+        <button onclick="updateProduct()">Güncelle</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
